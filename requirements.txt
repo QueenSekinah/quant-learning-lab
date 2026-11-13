@@ -1,0 +1,24 @@
+# Core – needed for all tests in basics/
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.12
+statsmodels>=0.14
+scikit-learn>=1.4
+pytest>=8.0
+pyarrow>=15
+
+# Working environment
+jupyterlab
+ipykernel
+ruff
+
+# Later (modules 07–09 and projects) – install when needed:
+# numba          # JIT compilation (07_performance)
+# polars duckdb  # modern DataFrames & SQL (09_data)
+# hypothesis     # property-based testing (08_engineering)
+# mypy           # type checking (08_engineering)
+# cvxpy          # convex optimization (P06)
+# lightgbm       # gradient boosting (P11)
+# yfinance       # price data (P01) – unofficial API, may break
+# pybind11       # C++ <-> Python (08_tooling, P12)

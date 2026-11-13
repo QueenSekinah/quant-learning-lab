@@ -1,0 +1,65 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+htmlcov/
+
+# --- C++ / CMake ---
+build/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+compile_commands.json
+CMakeUserPresets.json
+
+# --- Data (large / don't version) ---
+# Put raw data into a data/ folder. You may deliberately add small sample
+# files (< 1 MB) with `git add -f`.
+data/
+*.parquet
+*.h5
+*.hdf5
+*.feather
+*.gz
+*.zip
+*.db
+*.sqlite
+
+# --- Personal journal (may contain private notes and confidential interview questions) ---
+# Only the README and the template are versioned. Use a private repo if you want to keep your entries.
+journal/*
+!journal/README.md
+!journal/TEMPLATE.md
+
+# --- Editor / OS ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+
+# --- Secrets ---
+.env
+.env.*
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+secrets.*
+credentials.*

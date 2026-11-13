@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-toolsai.jupyter",
+    "charliermarsh.ruff",
+    "ms-vscode.cpptools",
+    "ms-vscode.cmake-tools",
+    "bierner.markdown-mermaid",
+    "yzhang.markdown-all-in-one",
+    "ms-vscode-remote.remote-wsl"
+  ]
+}
