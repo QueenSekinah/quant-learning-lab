@@ -137,11 +137,11 @@ Recruiters often look at your CV for just a few seconds. Strongest signals first
 - **SIG**: decision theory and poker are famously part of the training.
 - **Two Sigma, D. E. Shaw, G-Research, XTX**: data- and ML-driven, strong statistics and ML skills required.
 
-## 7. Self-Assessment (fill in every quarter)
+## 7. Self-Assessment (fill in every ~3 months)
 
-Rate yourself honestly from 1–5. The "evidence" column states *how* you can prove it (test result, project, score).
+Rate yourself honestly from 1–5 and write the date of each assessment into the column header (e.g. "Start (YYYY-MM-DD)"). The "evidence" column states *how* you can prove it (test result, project, score).
 
-| Skill | Q4/2026 | Q1/2027 | Q2/2027 | Q3/2027 | Target | Evidence |
+| Skill | Start _(date)_ | +3 months _(date)_ | +6 months _(date)_ | +9 months _(date)_ | Target | Evidence |
 |---|---|---|---|---|---|---|
 | Probability | | | | | 5 | |
 | Statistics | | | | | 4–5 | |

@@ -57,7 +57,7 @@ cmake --build --preset debug; build/debug/test_modern.exe
 2. **`std::expected` (C++23)** ⭐⭐ – Write `parse_price(std::string_view) -> std::expected<std::int64_t, ParseError>`.
    Compile with `-std=c++23` (g++ ≥ 12). Compare with exceptions: which is better on the hot path?
 3. **Exchange calendar** ⭐⭐ – Extend `weekdays_between` with a list of holidays (`std::set<sys_days>`). Compute the
-   2026 trading days of the NYSE (or your local exchange – look up the holidays).
+   trading days of the current year on the NYSE (or your local exchange – look up the holidays).
 4. **Dangling view** ⭐ – Write `std::string_view bad = std::string("temp");` and use `bad`. Under WSL/Linux with ASan:
    what does the sanitizer report?
 5. **Benchmarking `variant` vs. `virtual`** ⭐⭐⭐ – Process 10⁷ messages, once with `visit` and once via a

@@ -1,57 +1,97 @@
 # 🗺️ Roadmap
 
-> **Assumptions** (adjust them to your situation!): an example start in early **November 2026**, **10–15 hours per week** alongside university (less during exam periods),
-> main goal: **applications in fall 2027** for summer internships in 2028.
-> In parallel, check right away whether internships, insight programs or off-cycle positions for summer 2027 are still open, see
-> [interview/07_application](interview/07_application/README.md).
+> This roadmap is **not tied to calendar dates**. It defines the *order* of the phases, a *suggested duration* for each,
+> and milestone checks. You fill in your own dates in [Your Timeline](#your-timeline) below.
 >
-> The dates below are an **example timeline** – shift them to your own start date. If you have more time or an earlier goal, compress the phases. The order stays the same.
+> **Baseline assumption:** roughly **10–15 hours per week** (e.g. alongside university or a job, less during exam periods).
+> At that pace the full path takes about **12 months**. All durations in this repo (phases, modules, projects) are
+> rough estimates at this pace. With more time, compress the phases; with less, stretch them. **The order stays the same.**
+>
+> Plan backwards from your goal: if you are aiming for a summer internship, applications typically open **several months
+> earlier** (often in the summer/fall of the previous year), so phase 3 should end before your target firms' application
+> windows open. Also check right away whether internships, insight programs or off-cycle positions are still open now, see
+> [interview/07_application](interview/07_application/README.md).
 
 ---
+
+## Your Timeline
+
+Fill in the bracketed fields for your own situation and commit the file to your fork.
+
+- **My start date:** _(fill in, e.g. YYYY-MM-DD)_
+- **My hours per week:** _(fill in; the suggested durations assume ~10–15 h)_
+- **My goal:** _(fill in, e.g. "summer internship YYYY, quant developer")_
+- **Application windows of my target firms open around:** _(fill in, see [interview/07_application](interview/07_application/README.md))_
+
+| Phase | Suggested duration (at ~10–15 h/week) | My start _(fill in)_ | My end _(fill in)_ |
+|---|---|---|---|
+| **0 – Setup** | ~2 weeks | | |
+| **1 – Foundation** | ~3 months | | |
+| **2 – Build-up** | ~3 months | | |
+| **3 – Deepening & application prep** | ~3 months | | |
+| **4 – Masterpiece & interviews** | ~3 months and beyond (aligned with the application windows) | | |
 
 ## Overview
 
-| Phase | Period | Focus | Outcome |
+| Phase | Suggested duration | Focus | Outcome |
 |---|---|---|---|
-| **0 – Setup** | Nov 2026 (2 weeks) | Tools, Linux, Git, routines | Tests run, your fork is on GitHub, the daily routine is in place |
-| **1 – Foundation** | Nov 2026 – Jan 2027 | Python, C++ core, probability, linear algebra, DSA | P01 done, P02 (Python part) running |
-| **2 – Build-up** | Feb – Apr 2027 | Scientific stack, modern C++, statistics, derivatives, portfolio | P02, P03 and P04 done |
-| **3 – Deepening** | May – Jul 2027 | Concurrency, performance, stochastics, time series, research | 2–3 specialization projects, CV ready |
-| **4 – Masterpiece & interviews** | Aug – Oct 2027 + | Capstone, applications, intensive interview training | Applications sent, interviews, an offer 🎉 |
+| **0 – Setup** | ~2 weeks | Tools, Linux, Git, routines | Tests run, your fork is on GitHub, the daily routine is in place |
+| **1 – Foundation** | ~3 months | Python, C++ core, probability, linear algebra, DSA | P01 done, P02 (Python part) running |
+| **2 – Build-up** | ~3 months | Scientific stack, modern C++, statistics, derivatives, portfolio | P02, P03 and P04 done |
+| **3 – Deepening** | ~3 months | Concurrency, performance, stochastics, time series, research | 2–3 specialization projects, CV ready |
+| **4 – Masterpiece & interviews** | ~3 months + | Capstone, applications, intensive interview training | Applications sent, interviews, an offer 🎉 |
 
 ```mermaid
+flowchart LR
+    P0["Phase 0<br/>Setup<br/>~2 weeks"] --> P1["Phase 1<br/>Foundation<br/>~3 months"]
+    P1 --> P2["Phase 2<br/>Build-up<br/>~3 months"]
+    P2 --> P3["Phase 3<br/>Deepening and application prep<br/>~3 months"]
+    P3 --> P4["Phase 4<br/>Masterpiece and interviews<br/>~3 months +"]
+```
+
+<details>
+<summary>📅 Optional: a Gantt chart template for your own dates</summary>
+
+Copy the block below into this file, change the fence from <code>```text</code> to <code>```mermaid</code> and replace
+<code>YYYY-MM-DD</code> with your start date. All other bars are positioned relative to it (durations in weeks), so you only
+have to change one value. Shift or stretch the bars to fit your own pace, and align the application window with the
+dates your target firms actually open.
+
+```text
 gantt
-    title Learning roadmap Nov 2026 to Oct 2027
+    title My learning roadmap
     dateFormat YYYY-MM-DD
     axisFormat %b %y
     section Phase 0
-    Setup Linux Git routines          :2026-11-02, 14d
+    Setup Linux Git routines          :p0, YYYY-MM-DD, 2w
     section Phase 1 Foundation
-    Python 01-05                      :2026-11-16, 70d
-    C++ 01-03                         :2026-11-16, 84d
-    Math 03 and 01                    :2026-11-16, 84d
-    DSA part 1 and Finance 01         :2026-12-01, 60d
-    P01 Market Data Explorer          :2027-01-04, 21d
+    Python 01-05                      :p1a, after p0, 10w
+    C++ 01-03                         :p1b, after p0, 12w
+    Math 03 and 01                    :p1c, after p0, 12w
+    DSA part 1 and Finance 01         :p1d, after p0, 9w
+    P01 Market Data Explorer          :p1e, after p1a, 3w
     section Phase 2 Build-up
-    Python 06 08 09                   :2027-02-01, 63d
-    C++ 04 05 08                      :2027-02-01, 84d
-    Math 02 04 06                     :2027-02-01, 84d
-    Finance 02 and 03                 :2027-02-15, 70d
-    P02 P03 P04                       :2027-02-15, 75d
+    Python 06 08 09                   :p2a, after p1c, 9w
+    C++ 04 05 08                      :p2b, after p1c, 12w
+    Math 02 04 06                     :p2c, after p1c, 12w
+    Finance 02 and 03                 :p2d, after p1c, 10w
+    P02 P03 P04                       :p2e, after p1c, 11w
     section Phase 3 Deepening
-    C++ 06 07 and CS 03               :2027-05-01, 84d
-    Math 05 07 and Finance 04         :2027-05-01, 84d
-    Specialization projects           :2027-05-15, 77d
-    CV and list of firms              :2027-06-01, 30d
+    C++ 06 07 and CS 03               :p3a, after p2c, 12w
+    Math 05 07 and Finance 04         :p3b, after p2c, 12w
+    Specialization projects           :p3c, after p2c, 11w
+    CV and list of firms              :p3d, after p2c, 4w
     section Phase 4 Interviews
-    Application window                :crit, 2027-07-15, 90d
-    Capstone P12                      :2027-08-01, 60d
-    Weekly mock interviews            :2027-07-01, 120d
+    Weekly mock interviews            :p4a, after p3d, 16w
+    Application window                :crit, p4b, after p3b, 12w
+    Capstone P12                      :p4c, after p3b, 9w
 ```
+
+</details>
 
 ---
 
-## Phase 0 – Setup (2 weeks)
+## Phase 0 – Setup (suggested: ~2 weeks · my dates: _fill in_)
 
 **Content:** [docs/SETUP.md](docs/SETUP.md) · [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · [cs/02_linux_git](basics/cs/02_linux_git/README.md) (exercises 1, 5–9)
 
@@ -63,7 +103,7 @@ gantt
 - [ ] WSL2 (or native Linux) is installed, and the repo builds there
 - [ ] First Zetamac score and first journal entry recorded
 
-## Phase 1 – Foundation (Nov 2026 – Jan 2027)
+## Phase 1 – Foundation (suggested: ~3 months · my dates: _fill in_)
 
 | Track | Modules |
 |---|---|
@@ -83,7 +123,7 @@ gantt
 - [ ] … explain an order book, the microprice and adverse selection
 - [ ] … score Zetamac ≥ 35
 
-## Phase 2 – Build-up (Feb – Apr 2027)
+## Phase 2 – Build-up (suggested: ~3 months · my dates: _fill in_)
 
 | Track | Modules |
 |---|---|
@@ -102,7 +142,7 @@ gantt
 - [ ] … find memory errors with sanitizers under Linux/WSL
 - [ ] … show 100 solved LeetCode problems, Zetamac ≥ 45
 
-## Phase 3 – Deepening & Application Prep (May – Jul 2027)
+## Phase 3 – Deepening & Application Prep (suggested: ~3 months · my dates: _fill in_)
 
 | Track | Modules |
 |---|---|
@@ -112,7 +152,7 @@ gantt
 | CS | Finish [03 Systems & Networks](basics/cs/03_systems/README.md) |
 | Finance | [04 Quant Research](basics/finance/04_quant_research/README.md) |
 | Projects | Depending on your target role, 2–3 of [P05](projects/P05_pairs_trading/README.md), [P07](projects/P07_vol_surface/README.md), [P08](projects/P08_market_making_sim/README.md), [P09](projects/P09_low_latency_toolkit/README.md) (see specialization below) |
-| Applications | **CV finished by the end of June**, a list of firms with application windows, first mock interviews, competitions (e.g. Kaggle, IMC Prosperity if available) |
+| Applications | **CV finished by the end of this phase** (at the latest 4–6 weeks before your target application windows open), a list of firms with application windows, first mock interviews, competitions (e.g. Kaggle, IMC Prosperity if available) |
 
 **✔ Milestone check – you can …**
 - [ ] … implement a lock-free SPSC queue and explain memory ordering
@@ -122,9 +162,9 @@ gantt
 - [ ] … show a one-page CV that 2–3 people have proofread
 - [ ] … show 150 solved LeetCode problems, Zetamac ≥ 50, all 53 probability problems solved
 
-## Phase 4 – Masterpiece & Interviews (Aug – Oct 2027 and beyond)
+## Phase 4 – Masterpiece & Interviews (suggested: ~3 months and beyond · my dates: _fill in_)
 
-- **Applications** as soon as the windows open (often July–September). Apply early and broadly (25–40 firms and programs)
+- **Applications** as soon as the windows open (for summer internships often in the summer/fall of the previous year – check each firm). Apply early and broadly (25–40 firms and programs)
 - Projects: [P10](projects/P10_itch_feed_handler/README.md) or [P11](projects/P11_ml_alpha_pipeline/README.md) (depending on the role), then the [P12 capstone](projects/P12_capstone_trading_system/README.md)
 - **Intensive interview training:** weekly mocks, a postmortem after every real interview ([journal](journal/README.md)), targeted training of weaknesses
 
@@ -136,7 +176,7 @@ gantt
 
 ---
 
-## Example Weekly Plan (12 h)
+## Example Weekly Plan (~12 h – adapt it to your own hours)
 
 | Block | Time | Content |
 |---|---|---|

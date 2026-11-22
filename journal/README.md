@@ -14,9 +14,8 @@ the questions asked, what went well, what didn't, what you are training now.
 journal/
 ├── README.md
 ├── TEMPLATE.md
-├── 2026-W45.md
-├── 2026-W46.md
-└── 2027-09-14_firm_x.md
+├── YYYY-Www.md              ← one file per week, e.g. week 01, 02, …
+└── YYYY-MM-DD_firm_x.md     ← interview postmortem
 ```
 
 > 🔒 **Privacy:** your entries stay **local** by default – the repo's [`.gitignore`](../.gitignore) ignores everything in

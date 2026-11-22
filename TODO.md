@@ -1,7 +1,7 @@
 # ✅ TODO & Progress
 
 > Tick off finished items with `[x]` and commit the file. `python scripts/progress.py` counts the checkboxes per section
-> and shows the test results of all modules. Timeline: [ROADMAP.md](ROADMAP.md).
+> and shows the test results of all modules. Phases and your own timeline: [ROADMAP.md](ROADMAP.md).
 
 ---
 

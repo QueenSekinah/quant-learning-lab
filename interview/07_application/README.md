@@ -83,7 +83,7 @@ Copy this table into your journal or a spreadsheet:
 
 | Firm | Role | Location | Opens | Applied on | Status | Next step | Notes |
 |---|---|---|---|---|---|---|---|
-| Example Capital | Quant Dev Intern | London | Aug | 2027-08-15 | OA received | OA by 2027-08-22 | HackerRank, 90 min |
+| Example Capital | Quant Dev Intern | London | _(month)_ | _(YYYY-MM-DD)_ | OA received | OA by _(YYYY-MM-DD)_ | HackerRank, 90 min |
 
 ## 💪 Mindset
 

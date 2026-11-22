@@ -22,7 +22,7 @@
 | 📚 **32 modules** | Python (9), C++ (8), math (8), CS (3), finance (4) – each with theory, exercises, visualizations, derivations and interview questions |
 | 🚀 **12 portfolio projects** | From a market data explorer to an order book engine, an ITCH feed handler and a full mini trading system |
 | 🎯 **Interview training** | Mental math, 53 probability problems with solutions, brainteasers, market-making games, C++/stats/ML questions, CV advice |
-| 🗺️ **Roadmap & tracking** | A 12-month example plan, milestone checks, a checklist and a progress script |
+| 🗺️ **Roadmap & tracking** | A phase-based plan (~12 months at 10–15 h/week) that you schedule yourself, milestone checks, a checklist and a progress script |
 
 No prior finance knowledge is required. The exercises use only free tools and synthetic or public data.
 
@@ -119,7 +119,7 @@ Exercise types: 🧪 code with tests · 📊 visualization · ✍️ derivation 
 ```
 .
 ├── README.md            ← you are here
-├── ROADMAP.md           ← example timeline, phases, milestone checks
+├── ROADMAP.md           ← phases, suggested durations, your own timeline, milestone checks
 ├── TODO.md              ← every checkpoint, ready to tick off
 ├── SKILLS.md            ← which skills quant firms look for (including the invisible ones)
 ├── RESOURCES.md         ← books, courses, talks, data sources, competitions
